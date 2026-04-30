@@ -1,0 +1,6 @@
+Place your files in this folder:
+
+model.glb   - Android AR and web preview
+model.usdz  - iPhone/iPad AR Quick Look
+
+Keep these exact filenames, or update index.html.
